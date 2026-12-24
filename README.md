@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # STHAVYA — Smart Peer-to-Peer Residential Parking Marketplace
 
 **STHAVYA** is a production-grade, responsive, PWA-installable full-stack web application built for the **Bhilai, Durg, and Raipur (Chhattisgarh)** pilot corridor. It turns underutilized residential driveways, porches, and private compounds into verified, bookable smart parking bays with:
@@ -123,3 +124,6 @@ Open **http://localhost:3000**.
 - **Maps:** `leaflet`, `react-leaflet` (CartoDB Voyager / OpenStreetMap tiles)
 - **3D:** `three`, `@react-three/fiber`, `@react-three/drei` (100% procedural geometry)
 - **QR Codes:** `qrcode.react` (`QRCodeSVG`)
+=======
+# sthavya
+>>>>>>> 1ce812eb7fa3b5f332f813bed9dec7c7304fbca6
