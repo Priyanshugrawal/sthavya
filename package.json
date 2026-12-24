@@ -1,0 +1,37 @@
+{
+  "name": "sthavya",
+  "version": "1.0.0",
+  "private": true,
+  "description": "STHAVYA — Smart Peer-to-Peer Residential Parking Marketplace (Bhilai, Durg, Raipur)",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@react-three/drei": "9.114.3",
+    "@react-three/fiber": "8.17.10",
+    "leaflet": "1.9.4",
+    "lucide-react": "0.460.0",
+    "next": "14.2.28",
+    "qrcode.react": "4.1.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-leaflet": "4.2.1",
+    "three": "0.169.0"
+  },
+  "devDependencies": {
+    "@types/leaflet": "1.9.14",
+    "@types/node": "20.17.6",
+    "@types/react": "18.3.12",
+    "@types/react-dom": "18.3.1",
+    "@types/three": "0.169.0",
+    "autoprefixer": "10.4.20",
+    "eslint": "8.57.1",
+    "eslint-config-next": "14.2.28",
+    "postcss": "8.4.49",
+    "tailwindcss": "3.4.15",
+    "typescript": "5.6.3"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "STHAVYA — Smart P2P Residential Parking",
+  "short_name": "STHAVYA",
+  "description": "Smart Peer-to-Peer Residential Parking Marketplace for Bhilai, Durg & Raipur, Chhattisgarh.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#FFFFFF",
+  "theme_color": "#1E32B8",
+  "categories": ["travel", "navigation", "lifestyle", "utilities"],
+  "icons": [
+    {
+      "src": "/assets/Sthavya_Logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/assets/Sthavya_Logo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
